@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0877-stone-game) |
@@ -670,4 +671,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
