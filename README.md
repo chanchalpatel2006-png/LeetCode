@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0994-rotting-oranges) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1386-cinema-seat-allocation](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/1020-number-of-enclaves) |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/chanchalpatel2006-png/LeetCode/tree/master/1140-stone-game-ii) |
