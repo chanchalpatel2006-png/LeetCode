@@ -4,11 +4,11 @@ public:
         int n=bulbs.size();
         vector<int> freq(101,0);
         for(int x:bulbs){
-            freq[x]++;
+            freq[x]^=1;
         }
         vector<int> ans;
         for(int i=1;i<101;i++){
-            if(freq[i]&1){
+            if(freq[i]){
                 ans.push_back(i);
             }
         }
