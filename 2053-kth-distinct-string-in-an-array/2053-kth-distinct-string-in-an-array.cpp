@@ -1,24 +1,21 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        int n=arr.size();
-        map<string,int> mp;
-        mp[arr[0]]=0;
-        for(int i=1;i<n;i++){
-            if(mp[arr[i]]!=0 || (arr[i]==arr[0])){
-                mp[arr[i]]=-1;
-            }else{
-                mp[arr[i]]=i;
+        map<string, int> mp;
+
+        for (auto s : arr) {
+            mp[s]++;
+        }
+
+        for (auto s : arr) {
+            if (mp[s] == 1) {
+                k--;
+
+                if (k == 0)
+                    return s;
             }
         }
-        vector<int> idx;
-        for(auto it:mp){
-            if(it.second==-1) continue;
-            idx.push_back(it.second);
-        }
-        sort(idx.begin(),idx.end());
-        if(idx.size()<k) return "";
-        return arr[idx[k-1]];
-        
+
+        return "";
     }
 };
